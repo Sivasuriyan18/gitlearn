@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: lwm-deployment
 spec:
-  replicas: 10
+  replicas: 1
   selector:
     matchLabels:
       tier: frontend
