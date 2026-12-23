@@ -1,9 +1,9 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: lwm-deployment
+  name: GitOps_deployment
 spec:
-  replicas: 10
+  replicas: 5
   selector:
     matchLabels:
       tier: frontend
@@ -14,4 +14,4 @@ spec:
     spec:
       containers:
       - name: cont1
-        image: httpd
+        image: nginx:1:27
